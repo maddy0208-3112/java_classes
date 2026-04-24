@@ -1,0 +1,22 @@
+3 stags 
+1. untraked 
+
+2. staging area 
+
+3. commit phase 
+
+4 . modified stages 
+
+
+commands
+
+
+git config --global user.name "<name>"
+git config --global user.email "<email>"
+
+
+1.git init
+2. git add .<add a perticular file give name or folder>
+3. git commit -m "<custom messsages>"
+4. git remote add origin "<url>"
+5. git push -u origin master //by default

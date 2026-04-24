@@ -1,0 +1,90 @@
+-------------------------22 . 04 .2026 TUESDAY--------------------------------
+
+
+
+GIT  vcs
+
+
+
+ PR request cant touch production server without pr request (developer , testing , production)
+
+  
+git status
+
+git init - untracked 
+move to tracking staging
+then modifying 
+
+git config --global user.name <name>
+git config --global user.email <email>
+
+to add - git add <filename>
+git commit -m "<message>"
+add . -> all files 
+
+git log -> history
+
+touch 
+git add . 
+git commit -m "message"
+
+git switch master 
+
+git branch <name of the branch>
+
+
+$ history
+    1  git status
+    2  touch file1.txt
+    3  touch file1.txt
+    4  touch file1.txt
+    5  echo file1.txt
+    6  git init
+    7  git init
+    8  git init
+    9  git add file1.txt
+   10  git status
+   11  git commit -m " added files"
+   12  git config --global user.name "Madhesh"
+   13  git config --global user.email "dicem292001@gmail.com"
+   14  git config --global user.name
+   15  git config --global user.email
+   16  git commit -m "added files"
+   17  git commit -m "initial commint"
+   18  git status
+   19  git add .
+   20  git status
+   21  git commit -m "added new line"
+   22  git log
+   23  git status
+   24  git  add .
+   25  git status
+   26  git commint -m "added one more character"
+   27  git commit -m "added one more character"
+   28  git branch bugfix
+   29  git switch bigfix
+   30  git switch bugfix
+   31  touch file2.txt
+   32  touch file2.txt
+   33  touch file2.txt
+   34  touch file2.txt
+   35  touch file2.txt
+   36  git add .
+   37  git commit -m "created new file2"
+   38  git switch master
+   39  git merge bugfix
+   40  git branch
+   41  git switch bugfix
+   42  git add .
+   43  git commit -m "added fahh"
+   44  git switch master
+   45  git merge bugfix
+   46  git remote add origin https://github.com/dicem-143/first_repo.git
+   47  git remote add origin https://github.com/dicem-143/first_repo.git
+   48  git push -u origin master
+   49  git push -u origin master
+   50  git push -u origin master
+   51  git push -u origin master
+   52  ls history
+   53  history
+

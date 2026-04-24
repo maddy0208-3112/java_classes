@@ -1,0 +1,23 @@
+21-4-26
+
+3 wap to find the decimal to binary  and binary to decimal ;
+
+   1 wap to find the exponentiation of a give number 
+    2 wap to covert char to integer 
+
+
+length()
+
+variable.charAt(1) takes one char from the sring at specified index 
+ string to integer
+ char to integer 
+
+decimal to bin 
+bin to decimal 
+exponential 
+
+
+wap to check whether the given nubber is armstrong or not ;
+wap to reverse the give number ;
+wap to check whether the given number is strong or not ; hw
+wap to check whether the give number is prime or not ; hw
